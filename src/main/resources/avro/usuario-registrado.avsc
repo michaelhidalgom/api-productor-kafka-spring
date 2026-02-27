@@ -1,0 +1,10 @@
+{
+  "type": "record",
+  "name": "UsuarioRegistrado",
+  "namespace": "com.bcp.productor.model",
+  "fields": [
+    {"name": "id", "type": "int"},
+    {"name": "nombre", "type": "string"},
+    {"name": "email", "type": "string"}
+  ]
+}
